@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+youtube-transcript-api>=0.6.0
+unstructured
+validators
+requests
+pytube
